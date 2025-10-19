@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+<!-- News 1 -->
+<url>
+  <loc>https://www.viralnewslive.in/2025/10/blog-post_85.html</loc>
+  <news:news>
+    <news:publication>
+      <news:name>Viral News Live</news:name>
+      <news:language>hi</news:language>
+    </news:publication>
+    <news:publication_date>2025-10-20</news:publication_date>
+    <news:title>अपघातग्रस्तांना आमदार चंद्रकांत पाटील यांचा आधार — माणुसकीचे दर्शन घडविले</news:title>
+  </news:news>
+</url>
+
+<!-- News 2 -->
+<url>
+  <loc>https://www.viralnewslive.in/2025/10/blog-post_60.html</loc>
+  <news:news>
+    <news:publication>
+      <news:name>Viral News Live</news:name>
+      <news:language>hi</news:language>
+    </news:publication>
+    <news:publication_date>2025-10-20</news:publication_date>
+    <news:title>पद्मश्री डॉ. व्ही. बी. कोलते अभियांत्रिकी महाविद्यालयाच्या शैक्षणिक व सामाजिक यशाने ओमप्रकाश देशमुख मंत्रमुग्ध</news:title>
+  </news:news>
+</url>
+
+<!-- News 3 -->
+<url>
+  <loc>https://www.viralnewslive.in/2025/10/blog-post_25.html</loc>
+  <news:news>
+    <news:publication>
+      <news:name>Viral News Live</news:name>
+      <news:language>hi</news:language>
+    </news:publication>
+    <news:publication_date>2025-10-20</news:publication_date>
+    <news:title>शिवसेना पक्षप्रमुख मा. उद्धव साहेब ठाकरे यांच्या नेतृत्वावर विश्वास ठेवून शिवसेना बुलढाणा जिल्हा उपप्रमुख गजानन ठोसर यांच्या प्रमुख उपस्थितीत मलकापुर पारपेठ मधील युवकांचा शिवसेनेत जाहीर पक्षप्रवेश</news:title>
+  </news:news>
+</url>
+
+<!-- News 4 -->
+<url>
+  <loc>https://www.viralnewslive.in/2025/10/blog-post_76.html</loc>
+  <news:news>
+    <news:publication>
+      <news:name>Viral News Live</news:name>
+      <news:language>hi</news:language>
+    </news:publication>
+    <news:publication_date>2025-10-20</news:publication_date>
+    <news:title>लोणार पोलीसांची अवैध दारु विक्रेत्यावर धडाकेबाज कार्यवाही</news:title>
+  </news:news>
+</url>
+
+</urlset>
